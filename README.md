@@ -42,7 +42,6 @@ To keep the mainboard ultra-compact while allowing wireless smartphone communica
 
 </p>
 
-
 ### 2. Custom GNSS Receiver Board (6-Layer)
 A custom BGA adaptation of the u-blox **MIA-M10Q** receiver with a dedicated SAW filter and a top-mounted ceramic patch antenna. Designed as a footprint clone of the PA1010D, but utilizing a far superior engine capable of 10Hz updates across all constellations simultaneously.
 
